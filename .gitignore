@@ -19,6 +19,7 @@ lib64/
 parts/
 sdist/
 var/
+\\wsl.localhost\Ubuntu-24.04\home\syed\PhD\Conf_SMoE\datasets\CMU-MOSI
 wheels/
 share/python-wheels/
 *.egg-info/
